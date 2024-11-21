@@ -1,7 +1,3 @@
-Here's a revised version with clearer structure, more explicit instructions, and added context:
-
----
-
 # Release Process Documentation
 
 Follow these steps to ensure a smooth and consistent release process.
