@@ -20,8 +20,11 @@ Follow these steps to ensure a smooth and consistent release process.
   - **Tag Creation**: Select **Create a new tag on publish**.
   - **Generate Release Notes**:
     - Automatically generate the release notes.
-    - Copy the generated notes and paste them into the `CHANGELOG.md` file in your new release branch.
+    - Copy and paste the generated notes into the `CHANGELOG.md` file in your new release branch.
+    - Filter out commits unrelated to the release, such as updated dev dependencies, changes to GitHub actions, etc.
     - Review and modify the notes to match the existing format, improving commit messages if needed.
+
+
   - Save the release as a **Draft**.
 
 ## 4. Update the Version Number
