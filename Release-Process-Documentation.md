@@ -1,5 +1,3 @@
-# Release Process Documentation
-
 Follow these steps to ensure a smooth and consistent release process.
 
 ## 1. Create a Release Ticket
