@@ -81,8 +81,8 @@ Follow these steps to ensure a smooth and consistent release process.
 
 ## 11. Verify
 
-Verify the new version is available on [npmjs](https://www.npmjs.com/package/@equinor/eds-core-react?activeTab=versions). 
-Verify the new [storybook](https://storybook.eds.equinor.com/) is published.
+- Verify the new version is available on [npmjs](https://www.npmjs.com/package/@equinor/eds-core-react?activeTab=versions). 
+- Verify the new [storybook](https://storybook.eds.equinor.com/) is published.
 
 ## 12. Celebrate
 - Announce the release in #eds-design-system
